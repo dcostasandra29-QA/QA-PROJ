@@ -1,0 +1,79 @@
+Test Case ID,Test Scenario,Test Case Title,Pre-requistes,Test Steps,Test Data,Expected Result,Actual Result,Priority,Result,Comments
+TC_SF_001,"(TS_005)
+Search Functionality",Validate searching with an existing Product Name,1. Open the Application URL in any supported browser,"1. Enter any existing product name into the 'Search' text box field - <Refer Test Data>
+",Product Name: iMac,,,,,
+,,,,2. Click on the button having search icon (Validate ER-1),,1. Searched product should be displayed in the search results,,,,
+TC_SF_002,"(TS_005)
+Search Functionality",Validate searching with a non existing Product Name,1. Open the Application URL in any supported browser,"1. Enter non existing product name into the 'Search' text box field - <Refer Test Data>
+",Product Name: Fitbit,,,,,
+,,,,2. Click on the button having search icon (Validate ER-1),,1. 'There is no product that matches the search criteria' should be displayed in the Search Results page,,,,
+TC_SF_003,"(TS_005)
+Search Functionality",Validate searching without providing any Product Name,1. Open the Application URL in any supported browser,"1. Don't enter anything into the 'Search' text box field 
+",Not Applicable,,,,,
+,,,,2. Click on the button having search icon (Validate ER-1),,1.'There is no product that matches the search criteria' should be displayed in the Search Results page,,,,
+TC_SF_004,"(TS_005)
+Search Functionality",Validate searching for a product after login to the Application,"1. Open the Application URL in any supported browser
+2. Login to the Application","1. Enter any existing product name into the 'Search' text box field - <Refer Test Data>
+",Product Name: iMac,,,,,
+,,,,2. Click on the button having search icon (Validate ER-1),,1. Searched product should be displayed in the search results,,,,
+TC_SF_005,"(TS_005)
+Search Functionality",Validate searching by providing a search criteria which results in mulitple products,1. Open the Application URL in any supported browser,"1. Enter the search criteria in the 'Search' text box field which can result in mutliple products - <Refer Test Data>
+",Product Name: Mac,,,,,
+,,,,2. Click on the button having search icon (Validate ER-1),,1. More than one products should be displayed in the search results page,,,,
+TC_SF_006,"(TS_005)
+Search Functionality",Validate all the fields in the Search functionality and Search page have placeholders,1. Open the Application URL in any supported browser,"1. Don't enter anything into the 'Search' text box field 
+",Not Applicable,,,,,
+,,,,2. Click on the button having search icon (Validate ER-1),,"1. Proper placeholder text is displayed in the below fields:
+- Search text box field
+- Search Criteria text box field
+",,,,
+TC_SF_007,"(TS_005)
+Search Functionality",Validate searching using 'Search Criteria' field,1. Open the Application URL in any supported browser,"1. Don't enter anything into the 'Search' text box field 
+",Not Applicable,,,,,
+,,,,"2. Click on the button having search icon 
+",,,,,,
+,,,,"3. Enter any existing product name into the 'Search Criteria' text box field - <Refer Test Data>
+",,,,,,
+,,,,4. Click on 'Search' button (Validate ER-1),,1. Searched product should be displayed in the search results,,,,
+TC_SF_008,"(TS_005)
+Search Functionality",Validate Search using the text from the product description,1. Open the Application URL in any supported browser,"1. Don't enter anything into the 'Search' text box field 
+",Text in Production description of iMac Product:  iLife,,,,,
+,,,,"2. Click on the button having search icon 
+",,,,,,
+,,,,"3. Enter any text from the Product Description into the 'Search Criteria' text box field - <Refer Test Data>
+",,,,,,
+,,,,"4. Select 'Search in product descriptions' checkbox option
+",,,,,,
+,,,,5. Click on 'Search' button (Validate ER-1),,1. Product having the given text in its description should be displayed in the search results,,,,
+TC_SF_009,"(TS_005)
+Search Functionality",Validate Search by selecting the category of product,1. Open the Application URL in any supported browser,"1. Don't enter anything into the 'Search' text box field 
+
+","Product Name: iMac
+Correct Category Name: Mac
+Wrong Category Name: PC",,,,,
+,,,,"2. Click on the button having search icon 
+",,,,,,
+,,,,"3. Enter any Product Name into the 'Search Criteria' text box field - <Refer Test Data>
+",,,,,,
+,,,,"4. Select the correct category of the given Product Name into 'Category' dropdown field - <Refer Test Data>
+",,,,,,
+,,,,"5. Click on 'Search' button (Validate ER-1)
+",,1. Product should be successfully displayed in the search results.,,,,
+,,,,"6. Select a wrong category in tthe 'Category' dropdown field - - <Refer Test Data>
+",,,,,,
+,,,,7. Click on 'Search' button (Validate ER-2),,"
+2. 'There is no product that matches the search criteria' should be displayed in the Search Results page",,,,
+TC_SF_010,"(TS_005)
+Search Functionality",Validate Search by selecting  to search in subcategories,1. Open the Application URL in any supported browser,"1. Don't enter anything into the 'Search' text box field 
+","Product Name: iMac
+Parent Category Name: Desktops
+",,,,,
+,,,,"2. Click on the button having search icon 
+",,,,,,
+,,,,"3. Enter any Product Name into the 'Search Criteria' text box field - <Refer Test Data>
+",,,,,,
+,,,,4. Select the Parent category of the given Product Name into 'Category' dropdown field - <Refer Test Data>,,,,,,
+,,,,5. Click on 'Search' button (Validate ER-1),,"1. 'There is no product that matches the search criteria' should be displayed in the Search Results page
+",,,,
+,,,,6. Select 'Search in subcategories' checkbox field,,,,,,
+,,,,7. Click on 'Search' button (Validate ER-2),,2. Searched product should be displayed in the search results,,,,

@@ -1,0 +1,108 @@
+Test Case ID,Test Scenario,Test Case Title,Pre-requistes,Test Steps,Test Data,Expected Result,Actual Result,Priority,Result,Comments
+TC_LF_001,"(TS_002) 
+Login Functionality",Validate loggin into the application using the valid credentials.,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+","E-mail Address: sandra@gmail.com
+
+Password: 123456",,,,,
+,,,,"2. Click on 'login' option.
+",,,,,,
+,,,,"3. Enter the valid email address into 'E-mail Address' field. - <Refer Test Data>
+",,,,,,
+,,,,"4. Enter the valid password in the 'Password' field. - <Refer Test Data >
+",,,,,,
+,,,,5. Click on 'Login' button.,,"1. User should be navigated to Login Page.
+2. User should get logged in and taken to 'Account' Page.",,,,
+TC_LF_002,"(TS_002) 
+Login Functionality",Validate logging into the application using invalid credentials(i.e. Invalid email address and invalid password),1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+","E-mail Address: xyzzz12@gmail.com
+
+Password: xcdsc123",,,,,
+,,,,"2. Click on 'login' option.
+",,,,,,
+,,,,"3. Enter the invalid email address into 'E-mail Address' field. - <Refer Test Data>
+",,,,,,
+,,,,"4. Enter the invalid password in the 'Password' field. - <Refer Test Data >
+",,,,,,
+,,,,5. Click on 'Login' button.,,"1. Warning message with the text ""Warning: No match for Email Address and/or Password"" should be displayed.",,,,
+TC_LF_003,"(TS_002) 
+Login Functionality",Validate logging into the application using invalid email and valid password.,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+","E-mail Address: xyzzz12@gmail.com
+
+Password: 123456",,,,,
+,,,,"2. Click on 'login' option.
+",,,,,,
+,,,,"3. Enter the invalid email address into 'E-mail Address' field. - <Refer Test Data>
+",,,,,,
+,,,,"4. Enter the valid password in the 'Password' field. - <Refer Test Data >
+",,,,,,
+,,,,5. Click on 'Login' button.,,"1. Warning message with the text ""Warning: No match for Email Address and/or Password"" should be displayed.",,,,
+TC_LF_004,"(TS_002) 
+Login Functionality",Validate logging into the application using valid email and invalid password,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+","E-mail Address: sandra@gmail.com
+
+Password: xcdsc123",,,,,
+,,,,"2. Click on 'login' option.
+",,,,,,
+,,,,"3. Enter the valid email address into 'E-mail Address' field. - <Refer Test Data>
+",,,,,,
+,,,,"4. Enter the invalid password in the 'Password' field. - <Refer Test Data >
+",,,,,,
+,,,,5. Click on 'Login' button.,,"1. Warning message with the text ""Warning: No match for Email Address and/or Password"" should be displayed.",,,,
+TC_LF_005,"(TS_002) 
+Login Functionality",Validate logging into the application without providing any credentials,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+",NA,,,,,
+,,,,2. Click on 'login' option.,,,,,,
+,,,,3. Don't enter anything  into 'E-mail Address' field. ,,,,,,
+,,,,4. Don't enter anything in the 'Password' field.,,,,,,
+,,,,5. Click on 'Login' button.,,"1. Warning message with the text ""Warning: Please enter Email Address and/or Password"" should be displayed.",,,,
+TC_LF_006,"(TS_002) 
+Login Functionality",Validate 'Forgotten Password' link is available in the Login page and is working,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+",NA,,,,,
+,,,,"2. Click on 'login' option.
+",,,,,,
+,,,,3. Click on 'Forgotten Password' link.,,"1. User should be taken to 'Login' page and 'Forgotten Password' link should be displayed in the page 
+2. User should be taken to 'Forgotten Password' page",,,,
+TC_LF_007,"(TS_002) 
+Login Functionality",validate logging into the application using keyboard keys (Tab and Enter),1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu
+",NA,,,,,
+,,,,"2. Click on 'Login' option 
+",,,,,,
+,,,,"3. Press Tab keyboard key until the control comes to the E-Mail Address text field and enter the valid email address - <Refer Test Data>
+",,,,,,
+,,,,"4. Press Tab keyboard key to move the control to Password text field and enter the valid password - <Refer Test Data>
+)",,,,,,
+,,,,5. Press Tab keyboard key until the control comes 'Login' button and press 'Enter' key to submit (ER-1,,1. User should be able to log into the application,,,,
+TC_LF_008,"(TS_002) 
+Login Functionality",Validate Email address and Password field in the login page have the placeholder text,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu. 
+",NA,,,,,
+,,,,2. Click on 'login' option.,,1. Proper placeholder text should be displayed inside the 'Email Address' and 'Password' text field.,,,,
+TC_LF_009,"(TS_002) 
+Login Functionality",Validate logging into the application and browsing back using browsing back button,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+","E-mail Address: sandra@gmail.com
+
+Password: 123456",,,,,
+,,,,"2. Click on 'login' option.
+",,,,,,
+,,,,"3. Enter the valid email address into 'E-mail Address' field. - <Refer Test Data>
+",,,,,,
+,,,,"4. Enter the valid password in the 'Password' field. - <Refer Test Data >
+",,,,,,
+,,,,"5. Click on 'Login' button.
+",,,,,,
+,,,,6. Click on Browser back button.,,1. User should not logged out,,,,
+TC_LF_010,"(TS_002) 
+Login Functionality",validate logging out from the applocation and browsing back using browser back button,1. Open the Application https://demo.opencart.com/ in any Browsers. 2. Login credintials for an exisiting account is required.,"1. Click on 'My Account' Dropmenu.
+","E-mail Address: sandra@gmail.com
+
+Password: 123456",,,,,
+,,,,"2. Click on 'login' option.
+",,,,,,
+,,,,"3. Enter the valid email address into 'E-mail Address' field. - <Refer Test Data>
+",,,,,,
+,,,,"4. Enter the valid password in the 'Password' field. - <Refer Test Data >
+",,,,,,
+,,,,"5. Click on 'Login' button.
+",,,,,,
+,,,,"6. Click on 'My Account' Dropmenu and select 'Logout' option.
+",,,,,,
+,,,,7. Click on Browser back button.,,1. User should not get logged out again.,,,,
